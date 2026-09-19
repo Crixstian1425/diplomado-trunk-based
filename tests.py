@@ -1,1 +1,2 @@
-def test_basico():\n    assert True
+def test_basico():
+    assert True
